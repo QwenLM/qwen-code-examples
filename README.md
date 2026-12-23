@@ -69,6 +69,14 @@ Builds full-stack dashboard applications using React/Next.js + shadcn/ui + Tailw
 - **Location**: `skills/dashboard-builder/`
 - **Key Features**: Professional dark theme, big screen optimization, animated components, configurable data integrations, quick start templates, and additional large-screen components.
 
+### 5. CSV Worker Replay
+
+[CSV Worker Replay](skills/csv-worker-replay/SKILL.md) checks a local Node.js export after a lost reply. It reads SQLite and verifies every synthetic record, so it catches repeated pages even when the row count looks right.
+
+In a test project, copy the whole `skills/csv-worker-replay/` directory to `.qwen/skills/csv-worker-replay/` only if the destination is unused. In Qwen Code 0.31.0, choose `/csv-worker-replay`. If this repository is already enabled as an extension, use `/qwen-code-extension:csv-worker-replay` instead of copying files.
+
+To try the in-memory check directly from this checkout, use Node 24.20+ on the 24.x line and run `node --test skills/csv-worker-replay/scripts/verify.test.mjs`.
+
 ## Featured Extensions
 
 ### Improve
