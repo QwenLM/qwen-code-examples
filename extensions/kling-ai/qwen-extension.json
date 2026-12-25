@@ -1,0 +1,12 @@
+{
+  "name": "kling-ai",
+  "version": "1.0.0",
+  "description": "Official Kling AI Remote MCP extension for AI video, image, and audio generation in Qwen Code (Global & China Mainland).",
+  "mcpServers": {
+    "kling-ai": {
+      "httpUrl": "https://kling.ai/mcp/plugin"
+    }
+  },
+  "skills": "skills",
+  "contextFileName": "QWEN.md"
+}
